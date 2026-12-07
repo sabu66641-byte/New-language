@@ -55,7 +55,7 @@ def tokenize(source_code):
         ("KEYWORDS", r"\b(if|elif|else|while|for|in|break|continue|func|return)\b"),
         ("LOGIC", r"\b(and|or|not)\b"),
         ("ID", r"[a-zA-Z_]\w*"),
-        ("OP", r"\*\*|\+\+|--|\+=|-=|\*=|/=|%=|<<|>>|&=|\|=|\^=|==|!=|<=|>=|[+\-*/%=<>!&|^~]"),
+        ("OP", r"\*\*|\+\+|--|\+=|-=|\*=|/=|%=|<<=|>>=|<<|>>|&=|\|=|\^=|==|!=|<=|>=|[+\-*/%=<>!&|^~]"),
         ("LPAREN", r"\("),
         ("RPAREN", r"\)"),
         ("LBRACK", r"\["),
